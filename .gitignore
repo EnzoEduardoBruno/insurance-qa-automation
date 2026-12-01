@@ -1,0 +1,10 @@
+/target/
+/reports/
+/.tools/
+/.allure/
+/allure-results/
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
